@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="32" viewBox="0 0 73 32">
+<rect x="0.5" y="0.5" width="72" height="31" rx="8" fill="#19112A" stroke="#584267"/>
+<g transform="translate(7 7) scale(0.75)" fill="none" stroke="#B383E5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.58,10.48 L21.58,13.52 L19.04,13.93 L18.34,15.62 L19.85,17.70 L17.70,19.85 L15.62,18.34 L13.93,19.04 L13.52,21.58 L10.48,21.58 L10.07,19.04 L8.38,18.34 L6.30,19.85 L4.15,17.70 L5.66,15.62 L4.96,13.93 L2.42,13.52 L2.42,10.48 L4.96,10.07 L5.66,8.38 L4.15,6.30 L6.30,4.15 L8.38,5.66 L10.07,4.96 L10.48,2.42 L13.52,2.42 L13.93,4.96 L15.62,5.66 L17.70,4.15 L19.85,6.30 L18.34,8.38 L19.04,10.07 Z"/><path d="M9.7 15.2V8.8h2.9a1.8 1.8 0 0 1 0 3.6H9.7m2.4 0 2.2 2.8"/></g>
+<text x="31" y="20.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E3D4FF">Rust</text>
+</svg>

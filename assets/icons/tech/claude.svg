@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="32" viewBox="0 0 89 32">
+<rect x="0.5" y="0.5" width="88" height="31" rx="8" fill="#19112A" stroke="#584267"/>
+<g transform="translate(7 7) scale(0.75)" fill="none" stroke="#B383E5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12.00" y1="9.20" x2="12.00" y2="2.40"/><line x1="13.65" y1="9.73" x2="16.35" y2="6.01"/><line x1="14.66" y1="11.13" x2="21.13" y2="9.03"/><line x1="14.66" y1="12.87" x2="19.04" y2="14.29"/><line x1="13.65" y1="14.27" x2="17.64" y2="19.77"/><line x1="12.00" y1="14.80" x2="12.00" y2="19.40"/><line x1="10.35" y1="14.27" x2="6.36" y2="19.77"/><line x1="9.34" y1="12.87" x2="4.96" y2="14.29"/><line x1="9.34" y1="11.13" x2="2.87" y2="9.03"/><line x1="10.35" y1="9.73" x2="7.65" y2="6.01"/></g>
+<text x="31" y="20.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E3D4FF">Claude</text>
+</svg>

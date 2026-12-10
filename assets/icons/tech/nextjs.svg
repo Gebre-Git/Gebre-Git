@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="32" viewBox="0 0 87 32">
+<rect x="0.5" y="0.5" width="86" height="31" rx="8" fill="#19112A" stroke="#584267"/>
+<g transform="translate(7 7) scale(0.75)" fill="none" stroke="#B383E5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M8.8 15.8V8.4l8.4 10.9"/><path d="M15.2 8.4v4.9"/></g>
+<text x="31" y="20.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E3D4FF">Next.js</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61" height="32" viewBox="0 0 61 32">
+<rect x="0.5" y="0.5" width="60" height="31" rx="8" fill="#19112A" stroke="#584267"/>
+<g transform="translate(7 7) scale(0.75)" fill="none" stroke="#B383E5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 20 7.1v9.8L12 21.5 4 16.9V7.1Z"/><path d="M11.6 9.5a2.9 2.9 0 1 0 0 5"/><path d="M13.9 10.1v3.8M15.8 10.1v3.8M13 11.2h3.7M13 12.8h3.7"/></g>
+<text x="31" y="20.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E3D4FF">C#</text>
+</svg>
