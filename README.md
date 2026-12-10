@@ -4,33 +4,33 @@
 
 <p align="center"><a href="mailto:gebre2024mail@gmail.com"><img src="assets/email.svg" alt="Email" height="30"></a> &nbsp;&nbsp; <img src="assets/x.svg" alt="X" height="30"></p>
 
-**Full-stack software engineer building secured web apps, business automation and Linux based software.**
+**Software engineer building secure web apps, business automation and Linux tools.**
 
 Currently: Security Team Lead @ Global Equb · Database Engineer @ Haruraeltechnologies
 
 I help turn product ideas and business workflows into working software, from the database and authentication to a mobile-friendly interface and deployment.
 
-📫 **Available for freelance projects and part-time remote roles.** Reach me through email or LinkedIn above with a brief description of your project or role.
+📫 **Open to:** freelance projects and half time remote jobs.
 
 ## 🛠 What I Can Build for You
 
 - **Web Apps & Team Workspaces**: Centralized platforms for accounts, records, and daily operations, with role-based access and clear dashboards your team will actually use.
 - **Finance & Business Tools**: Expense tracking, trade review, inventory management, and debt records, so you always know where your numbers stand.
-- **Secure Authentication & Access Control**: OTP verification, password hashing, permission management, and end-to-end encryption where the product needs it. Your users' accounts and data stay protected.
+- **Secure Authentication & Access Control** includes authentication, OTP verification, password hashing, access control, and end-to-end encryption where the product calls for it.
 - **Real-Time Features**: Live chat and instant data updates over WebSockets, with no refresh needed.
 - **Linux Desktop Tools & Automation**: Custom utilities that remove repetitive work from everyday workflows.
-- **End-to-End Deployment**: From local development to a live product on self-hosted Linux VPS I manage, covering HTTPS, server hardening, and ongoing maintenance.
+- **End-to-End Deployment** · I can build your application and deploy it to a self-managed Linux VPS.
 
 ## ⭐ Featured work · Global Equb
 
 Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to the web. Members contribute on a schedule and receive the pooled money in turn.
 
-- **Engineering ownership** spans lead development, security and system administration, working with a team of developers.
+- **My role** — System admin, security lead and main software engineer, working as part of a team of developers.
 - **Group coordination** includes custom group options, subgroup chat and real-time updates over WebSockets.
 - **Identity and account security** includes 2-step verification, data encryption and password hashing with multiple security layer.
-- **Live on the web**, with a Play Store release soon.
+- **Live on the web**, with a Play Store release planned.
 
-[**View Global Equb**](https://www.getglobalequb.com/) · The code is private. I can walk you through the architecture and my responsibilities on a call.
+[**Get Global Equb**](https://www.getglobalequb.com/) · The code is private. I can walk you through the architecture and my responsibilities on a call.
 
 ## 🚀 Selected projects
 
