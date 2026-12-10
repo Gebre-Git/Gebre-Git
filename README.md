@@ -81,14 +81,3 @@ Snapshot through **10 December 2026**. Calendar window **11 December 2025 – 10
 </picture>
 
 [Source · GitHub contribution calendar](https://github.com/users/Gebre-Git/contributions) · [Monthly values and snapshot data](assets/analytics/snapshot.json)
-
-### Contribution mix
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/analytics/contribution-mix-mobile.svg">
-  <img src="assets/analytics/contribution-mix.svg" width="100%" alt="Contribution mix for 11 December 2025 through 10 December 2026. Commits 441, 95.9 percent. Pull requests 19, 4.1 percent. Issues 0 and pull-request reviews 0. Total 460 across these four categories.">
-</picture>
-
-The mix covers four public contribution types returned by GitHub's authenticated API. Calendar totals also include other contribution types and restricted activity.
-
-[Source · GitHub GraphQL contributions collection](https://docs.github.com/en/graphql/reference/objects#contributionscollection) · [Profile activity](https://github.com/Gebre-Git?tab=overview)

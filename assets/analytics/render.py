@@ -1,8 +1,8 @@
 """Render the public aggregate snapshot as self-contained desktop and mobile SVGs.
 
 Run with Python 3 from any directory. No network or third-party packages required.
-Calendar totals include all visible contribution activity. The mix covers four
-GraphQL contribution types. Timing uses authored dates from public default-branch
+Calendar totals include all visible contribution activity.
+Timing uses authored dates from public default-branch
 histories, filtered by GitHub author identity and deduplicated by commit SHA.
 """
 import json
@@ -79,47 +79,6 @@ def trend(mobile):
     save('contribution-trend-mobile.svg' if mobile else 'contribution-trend.svg', parts)
 
 
-def mix(mobile):
-    width, height = (360, 412) if mobile else (840, 420)
-    counts = DATA['mix']
-    total = sum(counts.values())
-    parts = frame(width, height, 'Contribution mix by activity type',
-                  f'{total} contributions across four public API categories. '
-                  'Each axis runs from zero at the center to 100 percent at its endpoint. ' +
-                  ', '.join(f'{k}: {v} ({v/total:.1%})' for k,v in counts.items()))
-    cx, cy = width / 2, 190
-    radius = 86 if mobile else 100
-    parts += [line(cx-radius, cy, cx+radius, cy, ACCENT, 1.5),
-              line(cx, cy-radius, cx, cy+radius, ACCENT, 1.5)]
-    categories = [
-        ('Commits', 'Commits', -1, 0, cx-radius-14, cy-18, 'end'),
-        ('PR reviews', 'Code review', 0, -1, cx, cy-radius-62, 'middle'),
-        ('Issues', 'Issues', 1, 0, cx+radius+14, cy-18, 'start'),
-        ('Pull requests', 'Pull requests', 0, 1, cx, cy+radius+26, 'middle'),
-    ]
-    points = []
-    for key, label, dx, dy, label_x, label_y, anchor in categories:
-        fraction = counts[key] / total
-        points.append((cx + dx*radius*fraction, cy + dy*radius*fraction))
-        parts += [text(label_x, label_y, f'{fraction:.1%}', 16, anchor, 500),
-                  text(label_x, label_y+20, label, 14, anchor),
-                  text(label_x, label_y+40, counts[key], 14, anchor)]
-    coordinates = ' '.join(f'{x:.3f},{y:.3f}' for x, y in points)
-    parts.append(f'<polygon points="{coordinates}" fill="{FILL}" '
-                 f'stroke="{ACCENT}" stroke-width="2.5" stroke-linejoin="round"/>')
-    for x, y in sorted(set(points)):
-        parts.append(f'<circle cx="{x:.3f}" cy="{y:.3f}" r="3.5" '
-                     f'fill="{TEXT}" stroke="{ACCENT}" stroke-width="1.5"/>')
-    if mobile:
-        parts += [text(cx, 371, '11 Dec 2025 – 10 Dec 2026', 14, 'middle'),
-                  text(cx, 391, f'As of {DATE} · GitHub GraphQL', 12, 'middle')]
-    else:
-        parts.append(text(cx, 400,
-                          f'11 Dec 2025 – 10 Dec 2026 · As of {DATE} · GitHub GraphQL',
-                          14, 'middle'))
-    save('contribution-mix-mobile.svg' if mobile else 'contribution-mix.svg', parts)
-
-
 def timing(mobile):
     width, height = (360, 350) if mobile else (840, 350)
     values = DATA['timing']['bins']
@@ -155,5 +114,4 @@ if __name__ == '__main__':
     assert sum(DATA['timing']['bins']) == DATA['timing']['sample_size']
     for mobile in [False, True]:
         trend(mobile)
-        mix(mobile)
         timing(mobile)
