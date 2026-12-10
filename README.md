@@ -92,30 +92,3 @@ Snapshot through **10 December 2026**. Calendar window **11 December 2025 – 10
 The mix covers four public contribution types returned by GitHub's authenticated API. Calendar totals also include other contribution types and restricted activity.
 
 [Source · GitHub GraphQL contributions collection](https://docs.github.com/en/graphql/reference/objects#contributionscollection) · [Profile activity](https://github.com/Gebre-Git?tab=overview)
-
-### Commits by hour · EAT (UTC+03:00)
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/analytics/commit-timing-mobile.svg">
-  <img src="assets/analytics/commit-timing.svg" width="100%" alt="Hourly histogram in EAT, UTC plus 3, of 149 authored commits from four public repositories between 11 December 2025 and 10 December 2026. The busiest hour is 17:00 with 26 commits. Snapshot 10 December 2026.">
-</picture>
-
-Sample of **149 authored commits** from the four public repositories below, using the same date window. Commits are attributed to **Gebre-Git**, deduplicated by SHA and grouped by authored time in EAT.
-
-[Source · GitHub public commit history API](https://docs.github.com/en/rest/commits/commits#list-commits)
-
-<details>
-<summary>Repository scope and method</summary>
-
-Only commits reachable from each repository's default branch were queried. The author-date window is 11 December 2025 00:00:00 UTC through 10 December 2026 23:59:59 UTC. The GitHub author login must match Gebre-Git. Hour bins are converted to EAT after filtering.
-
-| Public repository | Authored commits |
-| --- | ---: |
-| [Omarchy Glass Player](https://github.com/Gebre-Git/omarchy-glass-player/commits) | 115 |
-| [Project Management System](https://github.com/Gebre-Git/SIT-Project-management-system/commits) | 26 |
-| [Seismograph Simulator](https://github.com/Gebre-Git/seismographic-calculator/commits) | 8 |
-| [School Management System](https://github.com/Gebre-Git/School-Management-System-V3/commits) | 0 |
-
-The timing sample covers these repositories and branches. GitHub's contribution calendar applies its own contribution eligibility rules.
-
-</details>
