@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" role="img" aria-labelledby="title desc">
+<title id="title">Contributions by month</title>
+<desc id="desc">2025-12: 2, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 8, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 164. December 2026 is partial. Snapshot through 10 December 2026.</desc>
+<rect width="840" height="350" rx="16" fill="#100D1B"/>
+<rect x="0.5" y="0.5" width="839" height="349" rx="16" fill="none" stroke="#584267"/>
+<g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
+<text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contributions by month</text>
+<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">Dec 2025 – Dec 2026 · December 2026 partial</text>
+<rect x="45" y="94" width="771" height="163" fill="#19112A"/>
+<line x1="45" y1="257" x2="816" y2="257" stroke="#584267" stroke-width="1"/>
+<text x="36" y="261" font-size="12" text-anchor="end" font-weight="400">0</text>
+<line x1="45" y1="202.667" x2="816" y2="202.667" stroke="#584267" stroke-width="1"/>
+<text x="36" y="206.667" font-size="12" text-anchor="end" font-weight="400">60</text>
+<line x1="45" y1="148.333" x2="816" y2="148.333" stroke="#584267" stroke-width="1"/>
+<text x="36" y="152.333" font-size="12" text-anchor="end" font-weight="400">120</text>
+<line x1="45" y1="94" x2="816" y2="94" stroke="#584267" stroke-width="1"/>
+<text x="36" y="98" font-size="12" text-anchor="end" font-weight="400">180</text>
+<polygon points="45,257 45.00,255.19 109.25,249.76 173.50,230.74 237.75,166.44 302.00,118.45 366.25,170.97 430.50,202.67 494.75,225.31 559.00,249.76 623.25,170.97 687.50,174.59 751.75,126.60 816.00,108.49 816,257" fill="#39215A"/>
+<polyline points="45.00,255.19 109.25,249.76 173.50,230.74 237.75,166.44 302.00,118.45 366.25,170.97 430.50,202.67 494.75,225.31 559.00,249.76 623.25,170.97 687.50,174.59 751.75,126.60 816.00,108.49" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="45.00" cy="255.19" r="3.5" fill="#E3D4FF"/>
+<text x="45" y="244.189" font-size="12" text-anchor="middle" font-weight="400">2</text>
+<circle cx="109.25" cy="249.76" r="3.5" fill="#E3D4FF"/>
+<text x="109.25" y="238.756" font-size="12" text-anchor="middle" font-weight="400">8</text>
+<circle cx="173.50" cy="230.74" r="3.5" fill="#E3D4FF"/>
+<text x="173.5" y="219.739" font-size="12" text-anchor="middle" font-weight="400">29</text>
+<circle cx="237.75" cy="166.44" r="3.5" fill="#E3D4FF"/>
+<text x="237.75" y="155.444" font-size="12" text-anchor="middle" font-weight="400">100</text>
+<circle cx="302.00" cy="118.45" r="3.5" fill="#E3D4FF"/>
+<text x="302" y="107.45" font-size="12" text-anchor="middle" font-weight="400">153</text>
+<circle cx="366.25" cy="170.97" r="3.5" fill="#E3D4FF"/>
+<text x="366.25" y="159.972" font-size="12" text-anchor="middle" font-weight="400">95</text>
+<circle cx="430.50" cy="202.67" r="3.5" fill="#E3D4FF"/>
+<text x="430.5" y="191.667" font-size="12" text-anchor="middle" font-weight="400">60</text>
+<circle cx="494.75" cy="225.31" r="3.5" fill="#E3D4FF"/>
+<text x="494.75" y="214.306" font-size="12" text-anchor="middle" font-weight="400">35</text>
+<circle cx="559.00" cy="249.76" r="3.5" fill="#E3D4FF"/>
+<text x="559" y="238.756" font-size="12" text-anchor="middle" font-weight="400">8</text>
+<circle cx="623.25" cy="170.97" r="3.5" fill="#E3D4FF"/>
+<text x="623.25" y="159.972" font-size="12" text-anchor="middle" font-weight="400">95</text>
+<circle cx="687.50" cy="174.59" r="3.5" fill="#E3D4FF"/>
+<text x="687.5" y="163.594" font-size="12" text-anchor="middle" font-weight="400">91</text>
+<circle cx="751.75" cy="126.60" r="3.5" fill="#E3D4FF"/>
+<text x="751.75" y="115.6" font-size="12" text-anchor="middle" font-weight="400">144</text>
+<circle cx="816.00" cy="108.49" r="3.5" fill="#E3D4FF"/>
+<text x="816" y="97.4889" font-size="12" text-anchor="middle" font-weight="400">164</text>
+<text x="45" y="281" font-size="12" text-anchor="start" font-weight="400">Dec ’25</text>
+<text x="109.25" y="281" font-size="12" text-anchor="middle" font-weight="400">Jan</text>
+<text x="173.5" y="281" font-size="12" text-anchor="middle" font-weight="400">Feb</text>
+<text x="237.75" y="281" font-size="12" text-anchor="middle" font-weight="400">Mar</text>
+<text x="302" y="281" font-size="12" text-anchor="middle" font-weight="400">Apr</text>
+<text x="366.25" y="281" font-size="12" text-anchor="middle" font-weight="400">May</text>
+<text x="430.5" y="281" font-size="12" text-anchor="middle" font-weight="400">Jun</text>
+<text x="494.75" y="281" font-size="12" text-anchor="middle" font-weight="400">Jul</text>
+<text x="559" y="281" font-size="12" text-anchor="middle" font-weight="400">Aug</text>
+<text x="623.25" y="281" font-size="12" text-anchor="middle" font-weight="400">Sep</text>
+<text x="687.5" y="281" font-size="12" text-anchor="middle" font-weight="400">Oct</text>
+<text x="751.75" y="281" font-size="12" text-anchor="middle" font-weight="400">Nov</text>
+<text x="816" y="281" font-size="12" text-anchor="end" font-weight="400">Dec ’26</text>
+<text x="22" y="329" font-size="12" text-anchor="start" font-weight="400">As of 10 Dec 2026 · GitHub contribution calendar</text>
+</g>
+</svg>

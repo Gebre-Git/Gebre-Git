@@ -1,0 +1,83 @@
+{
+  "as_of": "2026-12-10",
+  "from": "2025-12-11",
+  "to": "2026-12-10",
+  "source": "https://github.com/users/Gebre-Git/contributions",
+  "total": 984,
+  "active_days": 156,
+  "last_30_days": 278,
+  "monthly": {
+    "2025-12": 2,
+    "2026-01": 8,
+    "2026-02": 29,
+    "2026-03": 100,
+    "2026-04": 153,
+    "2026-05": 95,
+    "2026-06": 60,
+    "2026-07": 35,
+    "2026-08": 8,
+    "2026-09": 95,
+    "2026-10": 91,
+    "2026-11": 144,
+    "2026-12": 164
+  },
+  "mix": {
+    "Commits": 441,
+    "Pull requests": 19,
+    "Issues": 0,
+    "PR reviews": 0
+  },
+  "timing": {
+    "from": "2025-12-11T00:00:00Z",
+    "to": "2026-12-10T23:59:59Z",
+    "scope": "Commits reachable from each public repository default branch",
+    "repositories": [
+      {
+        "repository": "Gebre-Git/omarchy-glass-player",
+        "commits": 115
+      },
+      {
+        "repository": "Gebre-Git/SIT-Project-management-system",
+        "commits": 26
+      },
+      {
+        "repository": "Gebre-Git/seismographic-calculator",
+        "commits": 8
+      },
+      {
+        "repository": "Gebre-Git/School-Management-System-V3",
+        "commits": 0
+      }
+    ],
+    "sample_size": 149,
+    "timezone": "EAT (UTC+03:00)",
+    "bins": [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      15,
+      19,
+      6,
+      4,
+      7,
+      3,
+      4,
+      26,
+      10,
+      0,
+      1,
+      7,
+      14,
+      13
+    ],
+    "earliest_authored_at": "2025-12-27T18:54:17Z",
+    "latest_authored_at": "2026-12-09T19:05:41Z"
+  }
+}
