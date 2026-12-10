@@ -6,40 +6,43 @@
 
 # Hi, I'm Gebremariam Birhanu 👋
 
-**Software engineer building secure web apps and Linux tools.** I’m based in Ethiopia and lead development on a live digital savings platform.
+**Full-stack software engineer building web apps, business tools and Linux desktop software.**
 
-I build web apps, mobile-friendly products and Linux desktop tools, from the database to the interface. I started coding in grade 10 and use AI tools today to work faster while staying responsible for the code I ship.
+I help turn product ideas and business workflows into working software, from the database and authentication to a mobile-friendly interface and deployment.
 
-📫 **Open to:** freelance projects and half time remote jobs.
+Based in Ethiopia, I lead development on **Global Equb, a live digital savings platform**, as part of a team of developers. My responsibilities also cover security and system administration, so my work extends beyond shipping features to running the product.
+
+📫 **Available for freelance projects and part-time remote roles.** Reach me through email or LinkedIn above with a brief description of your project or role.
 
 ## 🛠 What I can build for you
 
-- **Web apps** with login, user roles, databases and dashboards
-- **Secure platforms** with authentication, OTP verification, password hashing, access control and end-to-end encryption where the product calls for it
-- **Finance and business tools** for expense tracking, trading journals, inventory and debt management
-- **Real-time features** using WebSockets
-- **Linux desktop tools** and automation
-- **Build and deployment** from development to hosting on a Linux VPS I manage
+- **Web apps and team workspaces** that bring accounts, records and day-to-day tasks into one place, with user roles and dashboards
+- **Finance and business tools** to track expenses, review trades, manage inventory and organize debt records
+- **Authentication and access control** to protect accounts and manage permissions, including OTP verification, password hashing and end-to-end encryption where the product calls for it
+- **Real-time features** for chat and live data updates using WebSockets
+- **Linux desktop tools and automation** for media controls and everyday workflows
+- **Deployment to a Linux VPS** I manage, taking an application from local development to a hosted product
 
 ## ⭐ Featured work · Global Equb
 
-A digital version of *equb*, the traditional Ethiopian rotating savings system. Members contribute on a schedule, and each member receives the pooled money in turn.
+Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to the web. Members contribute on a schedule and receive the pooled money in turn.
 
-- **My role** — System admin, security lead and main software engineer, working as part of a team of developers
-- **Features** — Custom group options, subgroup chat, manual national ID verification, SIM-linked OTP verification, hashed passwords and real-time updates over WebSockets
-- **Status** — Live on the web, with a Play Store release planned
+- **Engineering ownership** spans lead development, security and system administration, working with a team of developers.
+- **Group coordination** includes custom group options, subgroup chat and real-time updates over WebSockets.
+- **Identity and account security** includes manual national ID verification, SIM-linked OTP verification and hashed passwords.
+- **Live on the web**, with a Play Store release planned.
 
-[**Get Global Equb**](https://www.getglobalequb.com/) · The code is private. I can walk you through the architecture on a call.
+[**View Global Equb**](https://www.getglobalequb.com/) · The code is private. I can walk you through the architecture and my responsibilities on a call.
 
 ## 🚀 Selected projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Omarchy Glass Player**](https://github.com/Gebre-Git/omarchy-glass-player) | A glass media widget for Omarchy and a standalone Linux player with cover art, playback controls, seeking, per-player volume and artwork-based tinting. | QML, Qt 6, Quickshell, MPRIS, D-Bus, PipeWire |
-| [**Project Management System**](https://github.com/Gebre-Git/SIT-Project-management-system) | A Notion-style team workspace with expiring invites, admin roles and an activity log. | React, TypeScript, Vite, Tailwind CSS, Firebase, Cloud Firestore |
-| **Trading Journal** | Logs trade plans, backtests and live trades across multiple accounts, with win-rate stats and Google sign-in. | Supabase, Google OAuth |
-| [**Seismograph Simulator**](https://github.com/Gebre-Git/seismographic-calculator) | Simulates earthquakes and visualizes live phone accelerometer data over WebSockets. Built with a teammate. | JavaScript, Vue, Vuetify, Chart.js, Python, FastAPI, WebSockets |
-| [**School Management System**](https://github.com/Gebre-Git/School-Management-System-V3) | A Windows desktop app I built in grade 10 for managing school records, attendance and results. | C#, Windows Forms, Guna UI, SQLite |
+| [**Project Management System**](https://github.com/Gebre-Git/SIT-Project-management-system) | Organizes team work in a Notion-style workspace with expiring invites, admin roles and an activity log. | React, TypeScript, Vite, Tailwind CSS, Firebase, Cloud Firestore |
+| **Trading Journal** | Helps traders review plans, backtests and live trades across accounts, with win-rate statistics and Google sign-in. | Supabase, Google OAuth |
+| [**Omarchy Glass Player**](https://github.com/Gebre-Git/omarchy-glass-player) | Provides Linux media controls through an Omarchy widget and standalone player, with cover art, seeking and per-player volume. | QML, Qt 6, Quickshell, MPRIS, D-Bus, PipeWire |
+| [**Seismograph Simulator**](https://github.com/Gebre-Git/seismographic-calculator) | Simulates earthquakes and turns live phone accelerometer data into charts over WebSockets. Built with a teammate. | JavaScript, Vue, Vuetify, Chart.js, Python, FastAPI, WebSockets |
+| [**School Management System**](https://github.com/Gebre-Git/School-Management-System-V3) | Manages school records, attendance and results in a Windows desktop app. Built in grade 10. | C#, Windows Forms, Guna UI, SQLite |
 
 ## 🧰 Tools
 
