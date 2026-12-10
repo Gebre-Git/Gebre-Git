@@ -80,32 +80,43 @@ def trend(mobile):
 
 
 def mix(mobile):
-    width, height = (360, 340) if mobile else (840, 300)
+    width, height = (360, 412) if mobile else (840, 420)
     counts = DATA['mix']
     total = sum(counts.values())
-    parts = frame(width, height, 'Contribution mix',
-                  f'{total} contributions across four public API categories. ' +
+    parts = frame(width, height, 'Contribution mix by activity type',
+                  f'{total} contributions across four public API categories. '
+                  'Each axis runs from zero at the center to 100 percent at its endpoint. ' +
                   ', '.join(f'{k}: {v} ({v/total:.1%})' for k,v in counts.items()))
-    parts += [text(22,34,'Contribution mix',18,weight=500),
-              text(22,59, f'{total} contributions across four categories', 13 if mobile else 14)]
-    colors = [ACCENT, TEXT, BORDER, FILL]
-    bar_width = width-44
-    x = 22
-    for (label, count), color in zip(counts.items(), colors):
-        segment = bar_width * count/total
-        if count:
-            parts.append(f'<rect x="{x:.3f}" y="81" width="{segment:.3f}" height="20" fill="{color}"/>')
-            x += segment
-    for i, ((label, count), color) in enumerate(zip(counts.items(), colors)):
-        row = 134 + i*35
-        parts.append(f'<rect x="22" y="{row-11}" width="10" height="10" rx="2" fill="{color}"/>')
-        parts += [text(44,row,label,14), text(width-104,row,count,14,'end'),
-                  text(width-22,row,f'{count/total:.1%}',14,'end')]
+    cx, cy = width / 2, 190
+    radius = 86 if mobile else 100
+    parts += [line(cx-radius, cy, cx+radius, cy, ACCENT, 1.5),
+              line(cx, cy-radius, cx, cy+radius, ACCENT, 1.5)]
+    categories = [
+        ('Commits', 'Commits', -1, 0, cx-radius-14, cy-18, 'end'),
+        ('PR reviews', 'Code review', 0, -1, cx, cy-radius-62, 'middle'),
+        ('Issues', 'Issues', 1, 0, cx+radius+14, cy-18, 'start'),
+        ('Pull requests', 'Pull requests', 0, 1, cx, cy+radius+26, 'middle'),
+    ]
+    points = []
+    for key, label, dx, dy, label_x, label_y, anchor in categories:
+        fraction = counts[key] / total
+        points.append((cx + dx*radius*fraction, cy + dy*radius*fraction))
+        parts += [text(label_x, label_y, f'{fraction:.1%}', 16, anchor, 500),
+                  text(label_x, label_y+20, label, 14, anchor),
+                  text(label_x, label_y+40, counts[key], 14, anchor)]
+    coordinates = ' '.join(f'{x:.3f},{y:.3f}' for x, y in points)
+    parts.append(f'<polygon points="{coordinates}" fill="{FILL}" '
+                 f'stroke="{ACCENT}" stroke-width="2.5" stroke-linejoin="round"/>')
+    for x, y in sorted(set(points)):
+        parts.append(f'<circle cx="{x:.3f}" cy="{y:.3f}" r="3.5" '
+                     f'fill="{TEXT}" stroke="{ACCENT}" stroke-width="1.5"/>')
     if mobile:
-        parts += [text(22,282,'11 Dec 2025 – 10 Dec 2026',12),
-                  text(22,316,f'As of {DATE} · GitHub GraphQL',12)]
+        parts += [text(cx, 371, '11 Dec 2025 – 10 Dec 2026', 14, 'middle'),
+                  text(cx, 391, f'As of {DATE} · GitHub GraphQL', 12, 'middle')]
     else:
-        parts += [text(22,278,f'11 Dec 2025 – 10 Dec 2026 · As of {DATE} · GitHub GraphQL',12)]
+        parts.append(text(cx, 400,
+                          f'11 Dec 2025 – 10 Dec 2026 · As of {DATE} · GitHub GraphQL',
+                          14, 'middle'))
     save('contribution-mix-mobile.svg' if mobile else 'contribution-mix.svg', parts)
 
 

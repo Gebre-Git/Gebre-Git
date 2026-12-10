@@ -1,29 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="title desc">
-<title id="title">Contribution mix</title>
-<desc id="desc">460 contributions across four public API categories. Commits: 441 (95.9%), Pull requests: 19 (4.1%), Issues: 0 (0.0%), PR reviews: 0 (0.0%)</desc>
-<rect width="840" height="300" rx="16" fill="#100D1B"/>
-<rect x="0.5" y="0.5" width="839" height="299" rx="16" fill="none" stroke="#584267"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="title desc">
+<title id="title">Contribution mix by activity type</title>
+<desc id="desc">460 contributions across four public API categories. Each axis runs from zero at the center to 100 percent at its endpoint. Commits: 441 (95.9%), Pull requests: 19 (4.1%), Issues: 0 (0.0%), PR reviews: 0 (0.0%)</desc>
+<rect width="840" height="420" rx="16" fill="#100D1B"/>
+<rect x="0.5" y="0.5" width="839" height="419" rx="16" fill="none" stroke="#584267"/>
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
-<text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contribution mix</text>
-<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">460 contributions across four categories</text>
-<rect x="22.000" y="81" width="763.122" height="20" fill="#B383E5"/>
-<rect x="785.122" y="81" width="32.878" height="20" fill="#E3D4FF"/>
-<rect x="22" y="123" width="10" height="10" rx="2" fill="#B383E5"/>
-<text x="44" y="134" font-size="14" text-anchor="start" font-weight="400">Commits</text>
-<text x="736" y="134" font-size="14" text-anchor="end" font-weight="400">441</text>
-<text x="818" y="134" font-size="14" text-anchor="end" font-weight="400">95.9%</text>
-<rect x="22" y="158" width="10" height="10" rx="2" fill="#E3D4FF"/>
-<text x="44" y="169" font-size="14" text-anchor="start" font-weight="400">Pull requests</text>
-<text x="736" y="169" font-size="14" text-anchor="end" font-weight="400">19</text>
-<text x="818" y="169" font-size="14" text-anchor="end" font-weight="400">4.1%</text>
-<rect x="22" y="193" width="10" height="10" rx="2" fill="#584267"/>
-<text x="44" y="204" font-size="14" text-anchor="start" font-weight="400">Issues</text>
-<text x="736" y="204" font-size="14" text-anchor="end" font-weight="400">0</text>
-<text x="818" y="204" font-size="14" text-anchor="end" font-weight="400">0.0%</text>
-<rect x="22" y="228" width="10" height="10" rx="2" fill="#39215A"/>
-<text x="44" y="239" font-size="14" text-anchor="start" font-weight="400">PR reviews</text>
-<text x="736" y="239" font-size="14" text-anchor="end" font-weight="400">0</text>
-<text x="818" y="239" font-size="14" text-anchor="end" font-weight="400">0.0%</text>
-<text x="22" y="278" font-size="12" text-anchor="start" font-weight="400">11 Dec 2025 – 10 Dec 2026 · As of 10 Dec 2026 · GitHub GraphQL</text>
+<line x1="320" y1="190" x2="520" y2="190" stroke="#B383E5" stroke-width="1.5"/>
+<line x1="420" y1="90" x2="420" y2="290" stroke="#B383E5" stroke-width="1.5"/>
+<text x="306" y="172" font-size="16" text-anchor="end" font-weight="500">95.9%</text>
+<text x="306" y="192" font-size="14" text-anchor="end" font-weight="400">Commits</text>
+<text x="306" y="212" font-size="14" text-anchor="end" font-weight="400">441</text>
+<text x="420" y="28" font-size="16" text-anchor="middle" font-weight="500">0.0%</text>
+<text x="420" y="48" font-size="14" text-anchor="middle" font-weight="400">Code review</text>
+<text x="420" y="68" font-size="14" text-anchor="middle" font-weight="400">0</text>
+<text x="534" y="172" font-size="16" text-anchor="start" font-weight="500">0.0%</text>
+<text x="534" y="192" font-size="14" text-anchor="start" font-weight="400">Issues</text>
+<text x="534" y="212" font-size="14" text-anchor="start" font-weight="400">0</text>
+<text x="420" y="316" font-size="16" text-anchor="middle" font-weight="500">4.1%</text>
+<text x="420" y="336" font-size="14" text-anchor="middle" font-weight="400">Pull requests</text>
+<text x="420" y="356" font-size="14" text-anchor="middle" font-weight="400">19</text>
+<polygon points="324.130,190.000 420.000,190.000 420.000,190.000 420.000,194.130" fill="#39215A" stroke="#B383E5" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="324.130" cy="190.000" r="3.5" fill="#E3D4FF" stroke="#B383E5" stroke-width="1.5"/>
+<circle cx="420.000" cy="190.000" r="3.5" fill="#E3D4FF" stroke="#B383E5" stroke-width="1.5"/>
+<circle cx="420.000" cy="194.130" r="3.5" fill="#E3D4FF" stroke="#B383E5" stroke-width="1.5"/>
+<text x="420" y="400" font-size="14" text-anchor="middle" font-weight="400">11 Dec 2025 – 10 Dec 2026 · As of 10 Dec 2026 · GitHub GraphQL</text>
 </g>
 </svg>
