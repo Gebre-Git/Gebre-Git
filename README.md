@@ -4,13 +4,11 @@
 
 <p align="center"><a href="mailto:gebre2024mail@gmail.com"><img src="assets/email.svg" alt="Email" height="30"></a> &nbsp;&nbsp; <img src="assets/x.svg" alt="X" height="30"></p>
 
-# Hi, I'm Gebremariam Birhanu 👋
-
 **Full-stack software engineer building secured web apps, business automation and Linux based software.**
-Currently: Security Team Lead @ Global Equb · xxx @ Haruraeltechnologies]
-I help turn product ideas and business workflows into working software, from the database and authentication to a mobile-friendly interface and deployment.
 
-Currently I am working as Security Team Lead @ Global Equb · Lead Data & Security Architect @ Haruraeltechnologies
+Currently: Security Team Lead @ Global Equb · Database Engineer @ Haruraeltechnologies
+
+I help turn product ideas and business workflows into working software, from the database and authentication to a mobile-friendly interface and deployment.
 
 📫 **Available for freelance projects and part-time remote roles.** Reach me through email or LinkedIn above with a brief description of your project or role.
 
@@ -36,9 +34,9 @@ Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to
 
 ## 🚀 Selected projects
 
-| [**Omarchy Glass Player**](https://github.com/Gebre-Git/omarchy-glass-player) | Provides Linux media controls through an Omarchy widget and standalone player, with cover art, seeking and per-player volume. | QML, Qt 6, Quickshell, MPRIS, D-Bus, PipeWire |
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [**Omarchy Glass Player**](https://github.com/Gebre-Git/omarchy-glass-player) | Provides Linux media controls through an Omarchy widget and standalone player, with cover art, seeking and per-player volume. | QML, Qt 6, Quickshell, MPRIS, D-Bus, PipeWire |
 | [**Project Management System**](https://github.com/Gebre-Git/SIT-Project-management-system) | Organizes team work in a Notion-style workspace with expiring invites, admin roles and an activity log. | React, TypeScript, Vite, Tailwind CSS, Firebase, Cloud Firestore |
 | **Trading Journal** | Helps traders review plans, backtests and live trades across accounts, with win-rate statistics and Google sign-in. | Supabase, Google OAuth |
 | [**Seismograph Simulator**](https://github.com/Gebre-Git/seismographic-calculator) | Simulates earthquakes and turns live phone accelerometer data into charts over WebSockets. Built with a teammate. | JavaScript, Vue, Vuetify, Chart.js, Python, FastAPI, WebSockets |
