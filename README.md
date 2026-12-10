@@ -53,19 +53,45 @@ Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to
 
 ### <img src="assets/icons/languages.svg" width="24" height="24" alt=""> Languages
 
-<img src="assets/icons/tech/javascript.svg" alt="JavaScript" height="28"> <img src="assets/icons/tech/python.svg" alt="Python" height="28"> <img src="assets/icons/tech/csharp.svg" alt="C#" height="28"> <img src="assets/icons/tech/rust.svg" alt="Rust" height="28"> <img src="assets/icons/tech/java.svg" alt="Java" height="28">
+<p align="center">
+  <img src="assets/icons/tech/javascript.svg" alt="JavaScript" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/python.svg" alt="Python" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/csharp.svg" alt="C#" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/rust.svg" alt="Rust" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/java.svg" alt="Java" height="28">
+</p>
 
 ### <img src="assets/icons/frontend.svg" width="24" height="24" alt=""> Frontend
 
-<img src="assets/icons/tech/react.svg" alt="React" height="28"> <img src="assets/icons/tech/tailwind.svg" alt="Tailwind CSS" height="28"> <img src="assets/icons/tech/nextjs.svg" alt="Next.js" height="28"> <img src="assets/icons/tech/threejs.svg" alt="Three.js" height="28">
+<p align="center">
+  <img src="assets/icons/tech/react.svg" alt="React" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/tailwind.svg" alt="Tailwind CSS" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/nextjs.svg" alt="Next.js" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/threejs.svg" alt="Three.js" height="28">
+</p>
 
 ### <img src="assets/icons/backend.svg" width="24" height="24" alt=""> Backend
 
-<img src="assets/icons/tech/nodejs.svg" alt="Node.js" height="28"> <img src="assets/icons/tech/django.svg" alt="Django" height="28">
+<p align="center">
+  <img src="assets/icons/tech/nodejs.svg" alt="Node.js" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/django.svg" alt="Django" height="28">
+</p>
 
 ### <img src="assets/icons/agents.svg" width="24" height="24" alt=""> Coding Agents
 
-<img src="assets/icons/tech/claude.svg" alt="Claude" height="28"> <img src="assets/icons/tech/codex.svg" alt="Codex" height="28">
+<p align="center">
+  <img src="assets/icons/tech/claude.svg" alt="Claude" height="28">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/tech/codex.svg" alt="Codex" height="28">
+</p>
 
 ## <img src="assets/icons/analytics.svg" width="28" height="28" alt=""> GitHub Analytics
 
