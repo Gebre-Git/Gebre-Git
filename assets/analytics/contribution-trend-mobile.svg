@@ -4,38 +4,34 @@
 <rect width="360" height="344" rx="16" fill="#100D1B"/>
 <rect x="0.5" y="0.5" width="359" height="343" rx="16" fill="none" stroke="#584267"/>
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
-<text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contributions by month</text>
-<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">December 2026 partial</text>
-<rect x="45" y="94" width="291" height="163" fill="#19112A"/>
-<line x1="45" y1="257" x2="336" y2="257" stroke="#584267" stroke-width="1"/>
-<text x="36" y="261" font-size="14" text-anchor="end" font-weight="400">0</text>
-<line x1="45" y1="202.667" x2="336" y2="202.667" stroke="#584267" stroke-width="1"/>
-<text x="36" y="206.667" font-size="14" text-anchor="end" font-weight="400">60</text>
-<line x1="45" y1="148.333" x2="336" y2="148.333" stroke="#584267" stroke-width="1"/>
-<text x="36" y="152.333" font-size="14" text-anchor="end" font-weight="400">120</text>
-<line x1="45" y1="94" x2="336" y2="94" stroke="#584267" stroke-width="1"/>
-<text x="36" y="98" font-size="14" text-anchor="end" font-weight="400">180</text>
-<polygon points="45,257 45.00,255.19 69.25,249.76 93.50,230.74 117.75,166.44 142.00,118.45 166.25,170.97 190.50,202.67 214.75,225.31 239.00,249.76 263.25,170.97 287.50,174.59 311.75,126.60 336.00,108.49 336,257" fill="#39215A"/>
-<polyline points="45.00,255.19 69.25,249.76 93.50,230.74 117.75,166.44 142.00,118.45 166.25,170.97 190.50,202.67 214.75,225.31 239.00,249.76 263.25,170.97 287.50,174.59 311.75,126.60 336.00,108.49" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="45.00" cy="255.19" r="3.5" fill="#E3D4FF"/>
-<circle cx="69.25" cy="249.76" r="3.5" fill="#E3D4FF"/>
-<circle cx="93.50" cy="230.74" r="3.5" fill="#E3D4FF"/>
-<circle cx="117.75" cy="166.44" r="3.5" fill="#E3D4FF"/>
-<circle cx="142.00" cy="118.45" r="3.5" fill="#E3D4FF"/>
-<circle cx="166.25" cy="170.97" r="3.5" fill="#E3D4FF"/>
-<circle cx="190.50" cy="202.67" r="3.5" fill="#E3D4FF"/>
-<circle cx="214.75" cy="225.31" r="3.5" fill="#E3D4FF"/>
-<circle cx="239.00" cy="249.76" r="3.5" fill="#E3D4FF"/>
-<circle cx="263.25" cy="170.97" r="3.5" fill="#E3D4FF"/>
-<circle cx="287.50" cy="174.59" r="3.5" fill="#E3D4FF"/>
-<circle cx="311.75" cy="126.60" r="3.5" fill="#E3D4FF"/>
-<circle cx="336.00" cy="108.49" r="3.5" fill="#E3D4FF"/>
-<text x="336" y="97.4889" font-size="14" text-anchor="middle" font-weight="400">164</text>
-<text x="45" y="281" font-size="14" text-anchor="start" font-weight="400">Dec ’25</text>
-<text x="117.75" y="281" font-size="14" text-anchor="middle" font-weight="400">Mar</text>
-<text x="190.5" y="281" font-size="14" text-anchor="middle" font-weight="400">Jun</text>
-<text x="263.25" y="281" font-size="14" text-anchor="middle" font-weight="400">Sep</text>
-<text x="336" y="281" font-size="14" text-anchor="end" font-weight="400">Dec ’26</text>
-<text x="22" y="323" font-size="14" text-anchor="start" font-weight="400">As of 10 Dec 2026 · GitHub</text>
+<text x="22" y="32" font-size="14" text-anchor="start" font-weight="400">Dec 2025 – Dec 2026</text>
+<rect x="45" y="64" width="291" height="226" fill="#19112A"/>
+<line x1="45" y1="290" x2="336" y2="290" stroke="#584267" stroke-width="1"/>
+<text x="36" y="294.00" font-size="14" text-anchor="end" font-weight="400">0</text>
+<line x1="45" y1="214.67" x2="336" y2="214.67" stroke="#584267" stroke-width="1"/>
+<text x="36" y="218.67" font-size="14" text-anchor="end" font-weight="400">60</text>
+<line x1="45" y1="139.33" x2="336" y2="139.33" stroke="#584267" stroke-width="1"/>
+<text x="36" y="143.33" font-size="14" text-anchor="end" font-weight="400">120</text>
+<line x1="45" y1="64" x2="336" y2="64" stroke="#584267" stroke-width="1"/>
+<text x="36" y="68.00" font-size="14" text-anchor="end" font-weight="400">180</text>
+<polygon points="45,290 45.00,287.49 69.25,279.96 93.50,253.59 117.75,164.44 142.00,97.9 166.25,170.72 190.50,214.67 214.75,246.06 239.00,279.96 263.25,170.72 287.50,175.74 311.75,109.2 336.00,84.09 336,290" fill="#39215A"/>
+<polyline points="45.00,287.49 69.25,279.96 93.50,253.59 117.75,164.44 142.00,97.9 166.25,170.72 190.50,214.67 214.75,246.06 239.00,279.96 263.25,170.72 287.50,175.74 311.75,109.2 336.00,84.09" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="45.00" cy="287.49" r="3.5" fill="#E3D4FF"/>
+<circle cx="69.25" cy="279.96" r="3.5" fill="#E3D4FF"/>
+<circle cx="93.50" cy="253.59" r="3.5" fill="#E3D4FF"/>
+<circle cx="117.75" cy="164.44" r="3.5" fill="#E3D4FF"/>
+<circle cx="142.00" cy="97.9" r="3.5" fill="#E3D4FF"/>
+<circle cx="166.25" cy="170.72" r="3.5" fill="#E3D4FF"/>
+<circle cx="190.50" cy="214.67" r="3.5" fill="#E3D4FF"/>
+<circle cx="214.75" cy="246.06" r="3.5" fill="#E3D4FF"/>
+<circle cx="239.00" cy="279.96" r="3.5" fill="#E3D4FF"/>
+<circle cx="263.25" cy="170.72" r="3.5" fill="#E3D4FF"/>
+<circle cx="287.50" cy="175.74" r="3.5" fill="#E3D4FF"/>
+<circle cx="311.75" cy="109.2" r="3.5" fill="#E3D4FF"/>
+<circle cx="336.00" cy="84.09" r="3.5" fill="#E3D4FF"/>
+<text x="336" y="73.09" font-size="14" text-anchor="middle" font-weight="400">164</text>
+<text x="117.75" y="316" font-size="14" text-anchor="middle" font-weight="400">Mar</text>
+<text x="190.5" y="316" font-size="14" text-anchor="middle" font-weight="400">Jun</text>
+<text x="263.25" y="316" font-size="14" text-anchor="middle" font-weight="400">Sep</text>
 </g>
 </svg>
