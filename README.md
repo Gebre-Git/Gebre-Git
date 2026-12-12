@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/gebremariam-birhanu-528044377/"><img src="assets/linkedin.svg" alt="LinkedIn" height="30"></a> &nbsp;&nbsp; <a href="https://gebremariam.dev/"><img src="assets/globe.svg" alt="Website" height="30"></a> &nbsp;&nbsp; <img src="assets/upwork.svg" alt="Upwork" height="30"></p>
 
-<p align="center"><a href="mailto:gebre2024mail@gmail.com"><img src="assets/email.svg" alt="Email" height="30"></a> &nbsp;&nbsp; <img src="assets/x.svg" alt="X" height="30"></p>
+<p align="center"><a href="mailto:gebre2024mail@gmail.com"><img src="assets/email.svg" alt="Email" height="30"></a> &nbsp;&nbsp; <a href="https://x.com/gebrre" target="_blank" rel="noopener"><img src="assets/x.svg" alt="X" height="30"></a></p>
 
 ## <img src="assets/icons/profile.svg" width="28" height="28" alt=""> Profile
 
@@ -11,8 +11,6 @@
 Currently: Database & Security Engineer @ <a href="https://www.getglobalequb.com/team/Gebremariam-Birhanu/" target="_blank" rel="noopener">Global Equb</a> · Database Engineer @ <a href="https://www.haruraeltechnologies.com/team/Gebremariam-Birhanu" target="_blank" rel="noopener">Haruraeltechnologies</a>
 
 I help turn product ideas and business workflows into working software, from the database and authentication to a mobile-friendly interface and deployment.
-
-**Available for freelance projects and part-time remote roles.** Reach me through email or LinkedIn above with a brief description of your project or role.
 
 ## <img src="assets/icons/services.svg" width="28" height="28" alt=""> What I Can Build for You
 
@@ -32,12 +30,12 @@ I help turn product ideas and business workflows into working software, from the
 
 Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to the web. Members contribute on a schedule and receive the pooled money in turn.
 
-- **Engineering ownership** spans lead development, security and system administration, working with a team of developers.
+- **Engineering contribution** worked on core database and security architecture during the app development.
 - **Group coordination** includes custom group options, subgroup chat and real-time updates over WebSockets.
 - **Identity and account security** includes 2-step verification, data encryption and password hashing with multiple security layer.
 - **Live on the web**, with a Play Store release soon.
 
-[**View Global Equb**](https://www.getglobalequb.com/) · The code is private. I can walk you through the architecture and my responsibilities on a call.
+[**View Global Equb**](https://www.getglobalequb.com/) · The code is private.
 
 ## <img src="assets/icons/projects.svg" width="28" height="28" alt=""> Selected projects
 
@@ -46,7 +44,6 @@ Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to
 | [**Omarchy Glass Player**](https://github.com/Gebre-Git/omarchy-glass-player) | Provides Linux media controls through an Omarchy widget and standalone player, with cover art, seeking and per-player volume.<br><br>**Stack** · QML, Qt 6, Quickshell, MPRIS, D-Bus, PipeWire |
 | [**Project Management System**](https://github.com/Gebre-Git/SIT-Project-management-system) | Organizes team work in a Notion-style workspace with expiring invites, admin roles and an activity log.<br><br>**Stack** · React, TypeScript, Vite, Tailwind CSS, Firebase, Cloud Firestore |
 | **Trading Journal** | Helps traders review plans, backtests and live trades across accounts, with win-rate statistics and Google sign-in.<br><br>**Stack** · Supabase, Google OAuth |
-| [**Seismograph Simulator**](https://github.com/Gebre-Git/seismographic-calculator) | Simulates earthquakes and turns live phone accelerometer data into charts over WebSockets. Built with a teammate.<br><br>**Stack** · JavaScript, Vue, Vuetify, Chart.js, Python, FastAPI, WebSockets |
 | [**School Management System**](https://github.com/Gebre-Git/School-Management-System-V3) | Manages school records, attendance and results in a Windows desktop app. Built in grade 10.<br><br>**Stack** · C#, Windows Forms, Guna UI, SQLite |
 
 ## <img src="assets/icons/stack.svg" width="28" height="28" alt=""> Tech stack
