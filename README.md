@@ -8,7 +8,7 @@
 
 **Full-stack software engineer building secured web apps, business automation and Linux based software.**
 
-Currently: Security Team Lead @ Global Equb · Database Engineer @ Haruraeltechnologies
+Currently: Database & Security Engineer @ <a href="https://www.getglobalequb.com/team/Gebremariam-Birhanu/" target="_blank" rel="noopener">Global Equb</a> · Database Engineer @ <a href="https://www.haruraeltechnologies.com/team/Gebremariam-Birhanu" target="_blank" rel="noopener">Haruraeltechnologies</a>
 
 I help turn product ideas and business workflows into working software, from the database and authentication to a mobile-friendly interface and deployment.
 
