@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-10",
-  "from": "2025-12-11",
-  "to": "2026-12-10",
+  "as_of": "2026-12-17",
+  "from": "2025-12-18",
+  "to": "2026-12-17",
   "source": "https://github.com/users/Gebre-Git/contributions",
-  "total": 984,
-  "active_days": 156,
-  "last_30_days": 278,
+  "total": 1162,
+  "active_days": 163,
+  "last_30_days": 429,
   "monthly": {
     "2025-12": 2,
     "2026-01": 8,
@@ -19,65 +19,171 @@
     "2026-09": 95,
     "2026-10": 91,
     "2026-11": 144,
-    "2026-12": 164
+    "2026-12": 342
   },
   "mix": {
-    "Commits": 441,
-    "Pull requests": 19,
-    "Issues": 0,
+    "Commits": 479,
+    "Pull requests": 28,
+    "Issues": 12,
     "PR reviews": 0
   },
   "timing": {
-    "from": "2025-12-11T00:00:00Z",
-    "to": "2026-12-10T23:59:59Z",
-    "scope": "Commits reachable from each public repository default branch",
+    "from": "2025-12-18T00:00:00Z",
+    "to": "2026-12-17T23:59:59Z",
+    "scope": "Public default branches, deduplicated by SHA",
     "repositories": [
       {
-        "repository": "Gebre-Git/omarchy-glass-player",
-        "commits": 115
+        "repository": "Gebre-Git/Campus-mini-datacenter-",
+        "commits": 7
+      },
+      {
+        "repository": "Gebre-Git/Gebre-Git",
+        "commits": 17
+      },
+      {
+        "repository": "Gebre-Git/HouseMarketplace",
+        "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/Magnetic-Levitation-Physics-Simulation-",
+        "commits": 9
+      },
+      {
+        "repository": "Gebre-Git/Routine-Management-System",
+        "commits": 6
       },
       {
         "repository": "Gebre-Git/SIT-Project-management-system",
         "commits": 26
       },
       {
-        "repository": "Gebre-Git/seismographic-calculator",
-        "commits": 8
+        "repository": "Gebre-Git/School-Management-System-V1",
+        "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/School-Management-System-V2",
+        "commits": 0
       },
       {
         "repository": "Gebre-Git/School-Management-System-V3",
         "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/Shemsu-Order-Management-System",
+        "commits": 139
+      },
+      {
+        "repository": "Gebre-Git/Solar-Array-Simulation",
+        "commits": 6
+      },
+      {
+        "repository": "Gebre-Git/Student-Innovation-Idea-portal-",
+        "commits": 12
+      },
+      {
+        "repository": "Gebre-Git/UniSWAP-logo-package",
+        "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/finance-tracking",
+        "commits": 22
+      },
+      {
+        "repository": "Gebre-Git/omarchy-glass-player",
+        "commits": 139
+      },
+      {
+        "repository": "Gebre-Git/omarchy-nvidia-hibernate-fix",
+        "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/omarchy-pdf-capture",
+        "commits": 6
+      },
+      {
+        "repository": "Gebre-Git/omasnap",
+        "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/seismographic-calculator",
+        "commits": 8
+      },
+      {
+        "repository": "Gebre-Git/tldr",
+        "commits": 0
+      },
+      {
+        "repository": "Gebre-Git/velora-clothsline",
+        "commits": 27
+      },
+      {
+        "repository": "Gebre-Git/zed",
+        "commits": 0
       }
     ],
-    "sample_size": 149,
+    "sample_size": 424,
     "timezone": "EAT (UTC+03:00)",
     "bins": [
-      8,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      12,
-      15,
-      19,
-      6,
-      4,
-      7,
-      3,
-      4,
-      26,
+      27,
+      27,
+      16,
       10,
+      5,
+      4,
       0,
-      1,
-      7,
+      0,
+      0,
       14,
-      13
+      25,
+      40,
+      13,
+      16,
+      19,
+      25,
+      25,
+      43,
+      21,
+      1,
+      3,
+      20,
+      28,
+      42
     ],
     "earliest_authored_at": "2025-12-27T18:54:17Z",
-    "latest_authored_at": "2026-12-09T19:05:41Z"
+    "latest_authored_at": "2026-12-16T19:05:37Z"
+  },
+  "stars": 14,
+  "prs": 28,
+  "issues": 12,
+  "repositories_contributed_to": 23,
+  "language_bytes": {
+    "JavaScript": 923846,
+    "TypeScript": 918642,
+    "C#": 302959,
+    "Python": 193016,
+    "Java": 105521,
+    "QML": 96048,
+    "HTML": 88876,
+    "Vue": 76627,
+    "CSS": 69689,
+    "PLpgSQL": 11861,
+    "SCSS": 9778,
+    "Shell": 5331,
+    "Lua": 1133,
+    "GLSL": 347
+  },
+  "joined": "2024-12-20",
+  "lifetime": 1249,
+  "streaks": {
+    "current": {
+      "days": 23,
+      "from": "2026-11-25",
+      "to": "2026-12-17"
+    },
+    "longest": {
+      "days": 23,
+      "from": "2026-11-25",
+      "to": "2026-12-17"
+    }
   }
 }

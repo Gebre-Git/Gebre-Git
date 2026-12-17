@@ -92,15 +92,25 @@ Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to
 
 ## <img src="assets/icons/analytics.svg" width="28" height="28" alt=""> GitHub Analytics
 
-**984 contributions** · **156 active days** · **278 contributions in the last 30 calendar days**
+<!-- analytics:start -->
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/analytics/overview-mobile.svg">
+  <img src="assets/analytics/overview.svg" width="100%" alt="GitHub statistics and most used languages by code bytes">
+</picture>
 
-Snapshot through **10 December 2026**. Calendar window **11 December 2025 – 10 December 2026**. The last 30 calendar days cover **11 November – 10 December 2026**.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/analytics/streak-mobile.svg">
+  <img src="assets/analytics/streak.svg" width="100%" alt="Lifetime contributions, current streak and longest streak">
+</picture>
 
 ### Contribution trend
 
+**1,162 contributions** · **163 active days** · **429 contributions in the last 30 calendar days**
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/analytics/contribution-trend-mobile.svg">
-  <img src="assets/analytics/contribution-trend.svg" width="100%" alt="Monthly contributions from December 2025 to December 2026. March 100, April 153, November 144 and December 164. December 2026 is partial. Total 984 as of 10 December 2026.">
+  <img src="assets/analytics/contribution-trend.svg" width="100%" alt="Monthly contributions from 18 Dec 2025 – 17 Dec 2026">
 </picture>
+<!-- analytics:end -->
 
 [Source · GitHub contribution calendar](https://github.com/users/Gebre-Git/contributions) · [Monthly values and snapshot data](assets/analytics/snapshot.json)
