@@ -3,9 +3,9 @@
   "from": "2025-12-19",
   "to": "2026-12-18",
   "source": "https://github.com/users/Gebre-Git/contributions",
-  "total": 1167,
-  "active_days": 163,
-  "last_30_days": 433,
+  "total": 1177,
+  "active_days": 164,
+  "last_30_days": 443,
   "monthly": {
     "2025-12": 2,
     "2026-01": 8,
@@ -19,11 +19,11 @@
     "2026-09": 95,
     "2026-10": 91,
     "2026-11": 144,
-    "2026-12": 347
+    "2026-12": 357
   },
   "mix": {
-    "Commits": 483,
-    "Pull requests": 29,
+    "Commits": 492,
+    "Pull requests": 30,
     "Issues": 12,
     "PR reviews": 0
   },
@@ -78,7 +78,7 @@
       },
       {
         "repository": "Gebre-Git/Student-Innovation-Idea-portal-",
-        "commits": 12
+        "commits": 21
       },
       {
         "repository": "Gebre-Git/UniSWAP-logo-package",
@@ -121,7 +121,7 @@
         "commits": 0
       }
     ],
-    "sample_size": 428,
+    "sample_size": 437,
     "timezone": "EAT (UTC+03:00)",
     "bins": [
       27,
@@ -133,9 +133,9 @@
       0,
       0,
       0,
-      14,
-      25,
-      40,
+      17,
+      29,
+      42,
       13,
       16,
       19,
@@ -150,10 +150,10 @@
       42
     ],
     "earliest_authored_at": "2025-12-27T18:54:17Z",
-    "latest_authored_at": "2026-12-17T19:13:35Z"
+    "latest_authored_at": "2026-12-18T07:16:52Z"
   },
   "stars": 14,
-  "prs": 29,
+  "prs": 30,
   "issues": 12,
   "repositories_contributed_to": 23,
   "language_bytes": {
@@ -161,29 +161,29 @@
     "TypeScript": 918642,
     "C#": 302959,
     "Python": 207424,
-    "Java": 105521,
+    "Java": 128765,
     "QML": 96048,
     "HTML": 88876,
     "Vue": 76627,
-    "CSS": 69689,
+    "CSS": 70082,
     "PLpgSQL": 11861,
     "SCSS": 9778,
-    "Shell": 5331,
+    "Shell": 5615,
     "Lua": 1133,
     "GLSL": 347
   },
   "joined": "2024-12-20",
-  "lifetime": 1254,
+  "lifetime": 1264,
   "streaks": {
     "current": {
-      "days": 23,
+      "days": 24,
       "from": "2026-11-25",
-      "to": "2026-12-17"
+      "to": "2026-12-18"
     },
     "longest": {
-      "days": 23,
+      "days": 24,
       "from": "2026-11-25",
-      "to": "2026-12-17"
+      "to": "2026-12-18"
     }
   }
 }
