@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title desc">
 <title id="title">Contributions by month</title>
-<desc id="desc">2025-12: 2, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 8, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 357. Through 18 Dec 2026.</desc>
+<desc id="desc">2025-12: 2, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 357. Through 18 Dec 2026.</desc>
 <rect x=".5" y=".5" width="359" height="343" rx="16" fill="#100D1B" stroke="#584267"/>
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contributions by month</text>
@@ -14,8 +14,8 @@
 <text x="36" y="152.333" font-size="14" text-anchor="end" font-weight="400">240</text>
 <line x1="45" y1="94" x2="336" y2="94" stroke="#584267" stroke-width="1"/>
 <text x="36" y="98" font-size="14" text-anchor="end" font-weight="400">360</text>
-<polygon points="45,257 45.00,256.09 69.25,253.38 93.50,243.87 117.75,211.72 142.00,187.73 166.25,213.99 190.50,229.83 214.75,241.15 239.00,253.38 263.25,213.99 287.50,215.80 311.75,191.80 336.00,95.36 336,257" fill="#39215A"/>
-<polyline points="45.00,256.09 69.25,253.38 93.50,243.87 117.75,211.72 142.00,187.73 166.25,213.99 190.50,229.83 214.75,241.15 239.00,253.38 263.25,213.99 287.50,215.80 311.75,191.80 336.00,95.36" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="45,257 45.00,256.09 69.25,253.38 93.50,243.87 117.75,211.72 142.00,187.73 166.25,213.99 190.50,229.83 214.75,241.15 239.00,252.93 263.25,213.99 287.50,215.80 311.75,191.80 336.00,95.36 336,257" fill="#39215A"/>
+<polyline points="45.00,256.09 69.25,253.38 93.50,243.87 117.75,211.72 142.00,187.73 166.25,213.99 190.50,229.83 214.75,241.15 239.00,252.93 263.25,213.99 287.50,215.80 311.75,191.80 336.00,95.36" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="45.00" cy="256.09" r="3.5" fill="#E3D4FF"/>
 <circle cx="69.25" cy="253.38" r="3.5" fill="#E3D4FF"/>
 <circle cx="93.50" cy="243.87" r="3.5" fill="#E3D4FF"/>
@@ -24,7 +24,7 @@
 <circle cx="166.25" cy="213.99" r="3.5" fill="#E3D4FF"/>
 <circle cx="190.50" cy="229.83" r="3.5" fill="#E3D4FF"/>
 <circle cx="214.75" cy="241.15" r="3.5" fill="#E3D4FF"/>
-<circle cx="239.00" cy="253.38" r="3.5" fill="#E3D4FF"/>
+<circle cx="239.00" cy="252.93" r="3.5" fill="#E3D4FF"/>
 <circle cx="263.25" cy="213.99" r="3.5" fill="#E3D4FF"/>
 <circle cx="287.50" cy="215.80" r="3.5" fill="#E3D4FF"/>
 <circle cx="311.75" cy="191.80" r="3.5" fill="#E3D4FF"/>
