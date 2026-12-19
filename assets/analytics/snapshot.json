@@ -3,9 +3,9 @@
   "from": "2025-12-20",
   "to": "2026-12-19",
   "source": "https://github.com/users/Gebre-Git/contributions",
-  "total": 1188,
+  "total": 1210,
   "active_days": 166,
-  "last_30_days": 449,
+  "last_30_days": 471,
   "monthly": {
     "2025-12": 2,
     "2026-01": 8,
@@ -19,11 +19,11 @@
     "2026-09": 95,
     "2026-10": 91,
     "2026-11": 144,
-    "2026-12": 367
+    "2026-12": 389
   },
   "mix": {
-    "Commits": 500,
-    "Pull requests": 32,
+    "Commits": 516,
+    "Pull requests": 38,
     "Issues": 12,
     "PR reviews": 0
   },
@@ -82,7 +82,7 @@
       },
       {
         "repository": "Gebre-Git/Trading-Journal",
-        "commits": 65
+        "commits": 80
       },
       {
         "repository": "Gebre-Git/UniSWAP-logo-package",
@@ -125,12 +125,12 @@
         "commits": 0
       }
     ],
-    "sample_size": 502,
+    "sample_size": 517,
     "timezone": "EAT (UTC+03:00)",
     "bins": [
       28,
       37,
-      18,
+      23,
       16,
       13,
       8,
@@ -148,21 +148,21 @@
       48,
       23,
       2,
-      3,
-      21,
+      4,
+      30,
       32,
       43
     ],
     "earliest_authored_at": "2025-12-27T18:54:17Z",
-    "latest_authored_at": "2026-12-18T22:51:53Z"
+    "latest_authored_at": "2026-12-19T18:20:33Z"
   },
   "stars": 17,
-  "prs": 32,
+  "prs": 38,
   "issues": 12,
   "repositories_contributed_to": 23,
   "language_bytes": {
-    "TypeScript": 1249380,
-    "JavaScript": 928350,
+    "TypeScript": 1249617,
+    "JavaScript": 948483,
     "C#": 302959,
     "Python": 207424,
     "Java": 128765,
@@ -177,7 +177,7 @@
     "GLSL": 347
   },
   "joined": "2024-12-20",
-  "lifetime": 1275,
+  "lifetime": 1297,
   "streaks": {
     "current": {
       "days": 25,
