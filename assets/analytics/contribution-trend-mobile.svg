@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title desc">
 <title id="title">Contributions by month</title>
-<desc id="desc">2025-12: 2, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 389. Through 19 Dec 2026.</desc>
+<desc id="desc">2025-12: 2, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 389. Through 20 Dec 2026.</desc>
 <rect x=".5" y=".5" width="359" height="343" rx="16" fill="#100D1B" stroke="#584267"/>
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contributions by month</text>
-<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">20 Dec 2025 – 19 Dec 2026</text>
+<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">21 Dec 2025 – 20 Dec 2026</text>
 <rect x="45" y="94" width="291" height="163" fill="#19112A"/>
 <line x1="45" y1="257" x2="336" y2="257" stroke="#584267" stroke-width="1"/>
 <text x="36" y="261" font-size="14" text-anchor="end" font-weight="400">0</text>
@@ -35,6 +35,6 @@
 <text x="190.5" y="281" font-size="14" text-anchor="middle" font-weight="400">Jun</text>
 <text x="263.25" y="281" font-size="14" text-anchor="middle" font-weight="400">Sep</text>
 <text x="336" y="281" font-size="14" text-anchor="end" font-weight="400">Dec</text>
-<text x="22" y="323" font-size="14" text-anchor="start" font-weight="400">As of 19 Dec 2026 · GitHub</text>
+<text x="22" y="323" font-size="14" text-anchor="start" font-weight="400">As of 20 Dec 2026 · GitHub</text>
 </g>
 </svg>
