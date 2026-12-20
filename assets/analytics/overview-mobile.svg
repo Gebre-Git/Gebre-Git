@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="540" viewBox="0 0 360 540" role="img" aria-labelledby="title desc">
 <title id="title">GitHub Statistics and Most Used Languages</title>
-<desc id="desc">Stars earned: 17, Commits · last 12 months: 524, Pull requests: 38, Issues: 12, Repositories contributed to: 23, TypeScript: 38.76%, JavaScript: 29.37%, C#: 9.38%, Python: 6.42%, Java: 3.99%, QML: 2.97%, Other: 9.10%</desc>
+<desc id="desc">Stars earned: 17, Commits · last 12 months: 524, Pull requests: 38, Issues: 12, Repositories contributed to: 24, TypeScript: 38.76%, JavaScript: 29.37%, C#: 9.38%, Python: 6.42%, Java: 3.99%, QML: 2.97%, Other: 9.10%</desc>
 
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <g transform="translate(0 0)">
@@ -21,7 +21,7 @@
 <text x="338" y="198" font-size="16" text-anchor="end" font-weight="600">12</text>
 <path transform="translate(22 221)" d="M4 16V4Q4 2 6 2H16V14H6Q2 15 5 18H16V14M8 6H12" fill="none" stroke="#B383E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="53" y="236" font-size="14" text-anchor="start" font-weight="400">Repositories contributed to</text>
-<text x="338" y="236" font-size="16" text-anchor="end" font-weight="600">23</text>
+<text x="338" y="236" font-size="16" text-anchor="end" font-weight="600">24</text>
 </g>
 <g transform="translate(0 278)">
 <rect x=".5" y=".5" width="359" height="261" rx="16" fill="#100D1B" stroke="#584267"/>
