@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title desc">
 <title id="title">Contributions by month</title>
-<desc id="desc">2025-12: 1, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 438. Through 22 Dec 2026.</desc>
+<desc id="desc">2025-12: 1, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 446. Through 22 Dec 2026.</desc>
 <rect x=".5" y=".5" width="359" height="343" rx="16" fill="#100D1B" stroke="#584267"/>
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contributions by month</text>
@@ -14,8 +14,8 @@
 <text x="36" y="152.333" font-size="14" text-anchor="end" font-weight="400">300</text>
 <line x1="45" y1="94" x2="336" y2="94" stroke="#584267" stroke-width="1"/>
 <text x="36" y="98" font-size="14" text-anchor="end" font-weight="400">450</text>
-<polygon points="45,257 45.00,256.64 69.25,254.10 93.50,246.50 117.75,220.78 142.00,201.58 166.25,222.59 190.50,235.27 214.75,244.32 239.00,253.74 263.25,222.59 287.50,224.04 311.75,204.84 336.00,98.35 336,257" fill="#39215A"/>
-<polyline points="45.00,256.64 69.25,254.10 93.50,246.50 117.75,220.78 142.00,201.58 166.25,222.59 190.50,235.27 214.75,244.32 239.00,253.74 263.25,222.59 287.50,224.04 311.75,204.84 336.00,98.35" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="45,257 45.00,256.64 69.25,254.10 93.50,246.50 117.75,220.78 142.00,201.58 166.25,222.59 190.50,235.27 214.75,244.32 239.00,253.74 263.25,222.59 287.50,224.04 311.75,204.84 336.00,95.45 336,257" fill="#39215A"/>
+<polyline points="45.00,256.64 69.25,254.10 93.50,246.50 117.75,220.78 142.00,201.58 166.25,222.59 190.50,235.27 214.75,244.32 239.00,253.74 263.25,222.59 287.50,224.04 311.75,204.84 336.00,95.45" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="45.00" cy="256.64" r="3.5" fill="#E3D4FF"/>
 <circle cx="69.25" cy="254.10" r="3.5" fill="#E3D4FF"/>
 <circle cx="93.50" cy="246.50" r="3.5" fill="#E3D4FF"/>
@@ -28,8 +28,8 @@
 <circle cx="263.25" cy="222.59" r="3.5" fill="#E3D4FF"/>
 <circle cx="287.50" cy="224.04" r="3.5" fill="#E3D4FF"/>
 <circle cx="311.75" cy="204.84" r="3.5" fill="#E3D4FF"/>
-<circle cx="336.00" cy="98.35" r="3.5" fill="#E3D4FF"/>
-<text x="336" y="87.3467" font-size="14" text-anchor="middle" font-weight="400">438</text>
+<circle cx="336.00" cy="95.45" r="3.5" fill="#E3D4FF"/>
+<text x="336" y="84.4489" font-size="14" text-anchor="middle" font-weight="400">446</text>
 <text x="45" y="281" font-size="14" text-anchor="start" font-weight="400">Dec</text>
 <text x="117.75" y="281" font-size="14" text-anchor="middle" font-weight="400">Mar</text>
 <text x="190.5" y="281" font-size="14" text-anchor="middle" font-weight="400">Jun</text>
