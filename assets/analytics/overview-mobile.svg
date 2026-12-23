@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="540" viewBox="0 0 360 540" role="img" aria-labelledby="title desc">
 <title id="title">GitHub Statistics and Most Used Languages</title>
-<desc id="desc">Stars earned: 17, Commits · last 12 months: 532, Pull requests: 38, Issues: 12, Repositories contributed to: 25, TypeScript: 37.57%, JavaScript: 28.46%, C#: 9.09%, Java: 6.96%, Python: 6.22%, QML: 2.88%, Other: 8.81%</desc>
+<desc id="desc">Stars earned: 17, Commits · last 12 months: 548, Pull requests: 38, Issues: 12, Repositories contributed to: 25, TypeScript: 37.03%, JavaScript: 28.06%, C#: 8.96%, Python: 7.33%, Java: 6.86%, QML: 2.84%, Other: 8.92%</desc>
 
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <g transform="translate(0 0)">
@@ -12,7 +12,7 @@
 <text x="338" y="84" font-size="16" text-anchor="end" font-weight="600">17</text>
 <path transform="translate(22 107)" d="M1 10H6M14 10H19M14 10A4 4 0 1 1 6 10A4 4 0 1 1 14 10" fill="none" stroke="#B383E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="53" y="122" font-size="14" text-anchor="start" font-weight="400">Commits · last 12 months</text>
-<text x="338" y="122" font-size="16" text-anchor="end" font-weight="600">532</text>
+<text x="338" y="122" font-size="16" text-anchor="end" font-weight="600">548</text>
 <path transform="translate(22 145)" d="M5 6V14M3 4a2 2 0 1 0 4 0a2 2 0 1 0-4 0M3 16a2 2 0 1 0 4 0a2 2 0 1 0-4 0M13 16a2 2 0 1 0 4 0a2 2 0 1 0-4 0M15 14V8Q15 4 11 4H10M12 2 10 4 12 6" fill="none" stroke="#B383E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="53" y="160" font-size="14" text-anchor="start" font-weight="400">Pull requests</text>
 <text x="338" y="160" font-size="16" text-anchor="end" font-weight="600">38</text>
@@ -27,34 +27,34 @@
 <rect x=".5" y=".5" width="359" height="261" rx="16" fill="#100D1B" stroke="#584267"/>
 <text x="22" y="35" font-size="18" text-anchor="start" font-weight="600">Most Used Languages</text>
 <clipPath id="bar"><rect x="22" y="58" width="316" height="14" rx="7"/></clipPath>
-<rect clip-path="url(#bar)" x="22.0000" y="58" width="118.7061" height="14" fill="#B383E5"/>
+<rect clip-path="url(#bar)" x="22.0000" y="58" width="117.0081" height="14" fill="#B383E5"/>
 <circle cx="27" cy="101" r="5" fill="#B383E5"/>
 <text x="38" y="106" font-size="14" text-anchor="start" font-weight="400">TypeScript</text>
-<text x="178" y="106" font-size="14" text-anchor="end" font-weight="400">37.57%</text>
-<rect clip-path="url(#bar)" x="140.7061" y="58" width="89.9489" height="14" fill="#E1C6FF"/>
+<text x="178" y="106" font-size="14" text-anchor="end" font-weight="400">37.03%</text>
+<rect clip-path="url(#bar)" x="139.0081" y="58" width="88.6622" height="14" fill="#E1C6FF"/>
 <circle cx="197" cy="101" r="5" fill="#E1C6FF"/>
 <text x="208" y="106" font-size="14" text-anchor="start" font-weight="400">JavaScript</text>
-<text x="348" y="106" font-size="14" text-anchor="end" font-weight="400">28.46%</text>
-<rect clip-path="url(#bar)" x="230.6550" y="58" width="28.7310" height="14" fill="#8975DA"/>
+<text x="348" y="106" font-size="14" text-anchor="end" font-weight="400">28.06%</text>
+<rect clip-path="url(#bar)" x="227.6703" y="58" width="28.3200" height="14" fill="#8975DA"/>
 <circle cx="27" cy="134" r="5" fill="#8975DA"/>
 <text x="38" y="139" font-size="14" text-anchor="start" font-weight="400">C#</text>
-<text x="178" y="139" font-size="14" text-anchor="end" font-weight="400">9.09%</text>
-<rect clip-path="url(#bar)" x="259.3859" y="58" width="21.9826" height="14" fill="#ECACDC"/>
+<text x="178" y="139" font-size="14" text-anchor="end" font-weight="400">8.96%</text>
+<rect clip-path="url(#bar)" x="255.9902" y="58" width="23.1764" height="14" fill="#ECACDC"/>
 <circle cx="197" cy="134" r="5" fill="#ECACDC"/>
-<text x="208" y="139" font-size="14" text-anchor="start" font-weight="400">Java</text>
-<text x="348" y="139" font-size="14" text-anchor="end" font-weight="400">6.96%</text>
-<rect clip-path="url(#bar)" x="281.3686" y="58" width="19.6709" height="14" fill="#9AB7F8"/>
+<text x="208" y="139" font-size="14" text-anchor="start" font-weight="400">Python</text>
+<text x="348" y="139" font-size="14" text-anchor="end" font-weight="400">7.33%</text>
+<rect clip-path="url(#bar)" x="279.1667" y="58" width="21.6682" height="14" fill="#9AB7F8"/>
 <circle cx="27" cy="167" r="5" fill="#9AB7F8"/>
-<text x="38" y="172" font-size="14" text-anchor="start" font-weight="400">Python</text>
-<text x="178" y="172" font-size="14" text-anchor="end" font-weight="400">6.22%</text>
-<rect clip-path="url(#bar)" x="301.0395" y="58" width="9.1087" height="14" fill="#BD91B4"/>
+<text x="38" y="172" font-size="14" text-anchor="start" font-weight="400">Java</text>
+<text x="178" y="172" font-size="14" text-anchor="end" font-weight="400">6.86%</text>
+<rect clip-path="url(#bar)" x="300.8349" y="58" width="8.9784" height="14" fill="#BD91B4"/>
 <circle cx="197" cy="167" r="5" fill="#BD91B4"/>
 <text x="208" y="172" font-size="14" text-anchor="start" font-weight="400">QML</text>
-<text x="348" y="172" font-size="14" text-anchor="end" font-weight="400">2.88%</text>
-<rect clip-path="url(#bar)" x="310.1482" y="58" width="27.8518" height="14" fill="#584267"/>
+<text x="348" y="172" font-size="14" text-anchor="end" font-weight="400">2.84%</text>
+<rect clip-path="url(#bar)" x="309.8132" y="58" width="28.1868" height="14" fill="#584267"/>
 <circle cx="27" cy="200" r="5" fill="#584267"/>
 <text x="38" y="205" font-size="14" text-anchor="start" font-weight="400">Other</text>
-<text x="178" y="205" font-size="14" text-anchor="end" font-weight="400">8.81%</text>
+<text x="178" y="205" font-size="14" text-anchor="end" font-weight="400">8.92%</text>
 <text x="22" y="242" font-size="14" text-anchor="start" font-weight="400">By code bytes · Public non-fork repositories</text>
 </g>
 </g>
