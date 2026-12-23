@@ -109,7 +109,7 @@ Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/analytics/contribution-trend-mobile.svg">
-  <img src="assets/analytics/contribution-trend.svg" width="100%" alt="Monthly contributions from 23 Dec 2025 – 22 Dec 2026">
+  <img src="assets/analytics/contribution-trend.svg" width="100%" alt="Monthly contributions from 24 Dec 2025 – 23 Dec 2026">
 </picture>
 <!-- analytics:end -->
 

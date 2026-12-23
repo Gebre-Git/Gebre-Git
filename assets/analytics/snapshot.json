@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-22",
-  "from": "2025-12-23",
-  "to": "2026-12-22",
+  "as_of": "2026-12-23",
+  "from": "2025-12-24",
+  "to": "2026-12-23",
   "source": "https://github.com/users/Gebre-Git/contributions",
   "total": 1266,
   "active_days": 167,
@@ -28,8 +28,8 @@
     "PR reviews": 0
   },
   "timing": {
-    "from": "2025-12-23T00:00:00Z",
-    "to": "2026-12-22T23:59:59Z",
+    "from": "2025-12-24T00:00:00Z",
+    "to": "2026-12-23T23:59:59Z",
     "scope": "Public default branches, deduplicated by SHA",
     "repositories": [
       {
@@ -179,11 +179,7 @@
   "joined": "2024-12-20",
   "lifetime": 1354,
   "streaks": {
-    "current": {
-      "days": 27,
-      "from": "2026-11-25",
-      "to": "2026-12-21"
-    },
+    "current": null,
     "longest": {
       "days": 27,
       "from": "2026-11-25",
