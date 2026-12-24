@@ -3,9 +3,9 @@
   "from": "2025-12-25",
   "to": "2026-12-24",
   "source": "https://github.com/users/Gebre-Git/contributions",
-  "total": 1283,
-  "active_days": 168,
-  "last_30_days": 545,
+  "total": 1293,
+  "active_days": 169,
+  "last_30_days": 555,
   "monthly": {
     "2025-12": 1,
     "2026-01": 8,
@@ -19,7 +19,7 @@
     "2026-09": 95,
     "2026-10": 91,
     "2026-11": 144,
-    "2026-12": 463
+    "2026-12": 473
   },
   "mix": {
     "Commits": 548,
@@ -43,6 +43,10 @@
       {
         "repository": "Gebre-Git/Gebre-Git",
         "commits": 21
+      },
+      {
+        "repository": "Gebre-Git/Hearing-Aid-Circuit",
+        "commits": 0
       },
       {
         "repository": "Gebre-Git/HouseMarketplace",
@@ -163,7 +167,7 @@
   "stars": 17,
   "prs": 38,
   "issues": 12,
-  "repositories_contributed_to": 25,
+  "repositories_contributed_to": 26,
   "language_bytes": {
     "TypeScript": 1251719,
     "JavaScript": 948483,
@@ -182,12 +186,12 @@
     "GLSL": 347
   },
   "joined": "2024-12-20",
-  "lifetime": 1371,
+  "lifetime": 1381,
   "streaks": {
     "current": {
-      "days": 1,
+      "days": 2,
       "from": "2026-12-23",
-      "to": "2026-12-23"
+      "to": "2026-12-24"
     },
     "longest": {
       "days": 27,
