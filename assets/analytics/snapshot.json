@@ -3,9 +3,9 @@
   "from": "2025-12-26",
   "to": "2026-12-25",
   "source": "https://github.com/users/Gebre-Git/contributions",
-  "total": 1333,
+  "total": 1344,
   "active_days": 170,
-  "last_30_days": 594,
+  "last_30_days": 605,
   "monthly": {
     "2025-12": 1,
     "2026-01": 8,
@@ -19,10 +19,10 @@
     "2026-09": 95,
     "2026-10": 91,
     "2026-11": 144,
-    "2026-12": 513
+    "2026-12": 524
   },
   "mix": {
-    "Commits": 588,
+    "Commits": 599,
     "Pull requests": 38,
     "Issues": 12,
     "PR reviews": 0
@@ -46,7 +46,7 @@
       },
       {
         "repository": "Gebre-Git/Hearing-Aid-Circuit",
-        "commits": 40
+        "commits": 51
       },
       {
         "repository": "Gebre-Git/HouseMarketplace",
@@ -133,7 +133,7 @@
         "commits": 0
       }
     ],
-    "sample_size": 581,
+    "sample_size": 592,
     "timezone": "EAT (UTC+03:00)",
     "bins": [
       31,
@@ -150,26 +150,26 @@
       46,
       13,
       20,
-      22,
+      25,
       27,
       31,
-      54,
+      56,
       23,
       2,
       6,
-      39,
-      39,
+      42,
+      42,
       65
     ],
     "earliest_authored_at": "2025-12-27T18:54:17Z",
-    "latest_authored_at": "2026-12-25T11:06:02Z"
+    "latest_authored_at": "2026-12-25T19:35:12Z"
   },
   "stars": 17,
   "prs": 38,
   "issues": 12,
   "repositories_contributed_to": 26,
   "language_bytes": {
-    "TypeScript": 1428188,
+    "TypeScript": 1491054,
     "JavaScript": 949315,
     "C#": 302959,
     "Python": 247935,
@@ -177,7 +177,7 @@
     "QML": 96048,
     "HTML": 90130,
     "Vue": 76627,
-    "CSS": 70521,
+    "CSS": 73360,
     "PLpgSQL": 39929,
     "SCSS": 9778,
     "Jupyter Notebook": 7845,
@@ -186,7 +186,7 @@
     "GLSL": 347
   },
   "joined": "2024-12-20",
-  "lifetime": 1421,
+  "lifetime": 1432,
   "streaks": {
     "current": {
       "days": 3,
