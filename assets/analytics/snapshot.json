@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-25",
-  "from": "2025-12-26",
-  "to": "2026-12-25",
+  "as_of": "2026-12-26",
+  "from": "2025-12-27",
+  "to": "2026-12-26",
   "source": "https://github.com/users/Gebre-Git/contributions",
   "total": 1344,
   "active_days": 170,
-  "last_30_days": 605,
+  "last_30_days": 602,
   "monthly": {
     "2025-12": 1,
     "2026-01": 8,
@@ -28,8 +28,8 @@
     "PR reviews": 0
   },
   "timing": {
-    "from": "2025-12-26T00:00:00Z",
-    "to": "2026-12-25T23:59:59Z",
+    "from": "2025-12-27T00:00:00Z",
+    "to": "2026-12-26T23:59:59Z",
     "scope": "Public default branches, deduplicated by SHA",
     "repositories": [
       {
@@ -169,15 +169,15 @@
   "issues": 12,
   "repositories_contributed_to": 26,
   "language_bytes": {
-    "TypeScript": 1491054,
+    "TypeScript": 1550792,
     "JavaScript": 949315,
     "C#": 302959,
     "Python": 247935,
-    "Java": 231800,
+    "Java": 242931,
+    "CSS": 98998,
     "QML": 96048,
     "HTML": 90130,
     "Vue": 76627,
-    "CSS": 73360,
     "PLpgSQL": 39929,
     "SCSS": 9778,
     "Jupyter Notebook": 7845,
