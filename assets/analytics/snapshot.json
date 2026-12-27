@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-26",
-  "from": "2025-12-27",
-  "to": "2026-12-26",
+  "as_of": "2026-12-27",
+  "from": "2025-12-28",
+  "to": "2026-12-27",
   "source": "https://github.com/users/Gebre-Git/contributions",
-  "total": 1360,
-  "active_days": 171,
-  "last_30_days": 618,
+  "total": 1359,
+  "active_days": 170,
+  "last_30_days": 612,
   "monthly": {
-    "2025-12": 1,
+    "2025-12": 0,
     "2026-01": 8,
     "2026-02": 29,
     "2026-03": 100,
@@ -22,14 +22,14 @@
     "2026-12": 540
   },
   "mix": {
-    "Commits": 599,
+    "Commits": 598,
     "Pull requests": 38,
     "Issues": 12,
     "PR reviews": 0
   },
   "timing": {
-    "from": "2025-12-27T00:00:00Z",
-    "to": "2026-12-26T23:59:59Z",
+    "from": "2025-12-28T00:00:00Z",
+    "to": "2026-12-27T23:59:59Z",
     "scope": "Public default branches, deduplicated by SHA",
     "repositories": [
       {
@@ -118,7 +118,7 @@
       },
       {
         "repository": "Gebre-Git/seismographic-calculator",
-        "commits": 8
+        "commits": 7
       },
       {
         "repository": "Gebre-Git/tldr",
@@ -133,7 +133,7 @@
         "commits": 0
       }
     ],
-    "sample_size": 592,
+    "sample_size": 591,
     "timezone": "EAT (UTC+03:00)",
     "bins": [
       31,
@@ -157,11 +157,11 @@
       23,
       2,
       6,
-      42,
+      41,
       42,
       65
     ],
-    "earliest_authored_at": "2025-12-27T18:54:17Z",
+    "earliest_authored_at": "2026-01-03T08:03:35Z",
     "latest_authored_at": "2026-12-25T19:35:12Z"
   },
   "stars": 17,

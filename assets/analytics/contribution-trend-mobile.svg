@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title desc">
 <title id="title">Contributions by month</title>
-<desc id="desc">2025-12: 1, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 540. Through 26 Dec 2026.</desc>
+<desc id="desc">2025-12: 0, 2026-01: 8, 2026-02: 29, 2026-03: 100, 2026-04: 153, 2026-05: 95, 2026-06: 60, 2026-07: 35, 2026-08: 9, 2026-09: 95, 2026-10: 91, 2026-11: 144, 2026-12: 540. Through 27 Dec 2026.</desc>
 <rect x=".5" y=".5" width="359" height="343" rx="16" fill="#100D1B" stroke="#584267"/>
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <text x="22" y="34" font-size="18" text-anchor="start" font-weight="500">Contributions by month</text>
-<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">27 Dec 2025 – 26 Dec 2026</text>
+<text x="22" y="59" font-size="14" text-anchor="start" font-weight="400">28 Dec 2025 – 27 Dec 2026</text>
 <rect x="45" y="94" width="291" height="163" fill="#19112A"/>
 <line x1="45" y1="257" x2="336" y2="257" stroke="#584267" stroke-width="1"/>
 <text x="36" y="261" font-size="14" text-anchor="end" font-weight="400">0</text>
@@ -14,9 +14,9 @@
 <text x="36" y="152.333" font-size="14" text-anchor="end" font-weight="400">360</text>
 <line x1="45" y1="94" x2="336" y2="94" stroke="#584267" stroke-width="1"/>
 <text x="36" y="98" font-size="14" text-anchor="end" font-weight="400">540</text>
-<polygon points="45,257 45.00,256.70 69.25,254.59 93.50,248.25 117.75,226.81 142.00,210.82 166.25,228.32 190.50,238.89 214.75,246.44 239.00,254.28 263.25,228.32 287.50,229.53 311.75,213.53 336.00,94.00 336,257" fill="#39215A"/>
-<polyline points="45.00,256.70 69.25,254.59 93.50,248.25 117.75,226.81 142.00,210.82 166.25,228.32 190.50,238.89 214.75,246.44 239.00,254.28 263.25,228.32 287.50,229.53 311.75,213.53 336.00,94.00" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="45.00" cy="256.70" r="3.5" fill="#E3D4FF"/>
+<polygon points="45,257 45.00,257.00 69.25,254.59 93.50,248.25 117.75,226.81 142.00,210.82 166.25,228.32 190.50,238.89 214.75,246.44 239.00,254.28 263.25,228.32 287.50,229.53 311.75,213.53 336.00,94.00 336,257" fill="#39215A"/>
+<polyline points="45.00,257.00 69.25,254.59 93.50,248.25 117.75,226.81 142.00,210.82 166.25,228.32 190.50,238.89 214.75,246.44 239.00,254.28 263.25,228.32 287.50,229.53 311.75,213.53 336.00,94.00" fill="none" stroke="#B383E5" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="45.00" cy="257.00" r="3.5" fill="#E3D4FF"/>
 <circle cx="69.25" cy="254.59" r="3.5" fill="#E3D4FF"/>
 <circle cx="93.50" cy="248.25" r="3.5" fill="#E3D4FF"/>
 <circle cx="117.75" cy="226.81" r="3.5" fill="#E3D4FF"/>
@@ -35,6 +35,6 @@
 <text x="190.5" y="281" font-size="14" text-anchor="middle" font-weight="400">Jun</text>
 <text x="263.25" y="281" font-size="14" text-anchor="middle" font-weight="400">Sep</text>
 <text x="336" y="281" font-size="14" text-anchor="end" font-weight="400">Dec</text>
-<text x="22" y="323" font-size="14" text-anchor="start" font-weight="400">As of 26 Dec 2026 · GitHub</text>
+<text x="22" y="323" font-size="14" text-anchor="start" font-weight="400">As of 27 Dec 2026 · GitHub</text>
 </g>
 </svg>
