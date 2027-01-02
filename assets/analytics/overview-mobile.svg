@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="540" viewBox="0 0 360 540" role="img" aria-labelledby="title desc">
 <title id="title">GitHub Statistics and Most Used Languages</title>
-<desc id="desc">Stars earned: 17, Commits · last 12 months: 604, Pull requests: 39, Issues: 12, Repositories contributed to: 26, TypeScript: 41.59%, JavaScript: 25.46%, C#: 8.12%, Python: 6.81%, Java: 6.58%, CSS: 2.65%, Other: 8.78%</desc>
+<desc id="desc">Stars earned: 17, Commits · last 12 months: 604, Pull requests: 39, Issues: 12, Repositories contributed to: 26, TypeScript: 41.58%, JavaScript: 25.45%, C#: 8.12%, Python: 6.81%, Java: 6.60%, CSS: 2.65%, Other: 8.78%</desc>
 
 <g fill="#E3D4FF" font-family="DejaVu Sans, Arial, sans-serif">
 <g transform="translate(0 0)">
@@ -27,31 +27,31 @@
 <rect x=".5" y=".5" width="359" height="261" rx="16" fill="#100D1B" stroke="#584267"/>
 <text x="22" y="35" font-size="18" text-anchor="start" font-weight="600">Most Used Languages</text>
 <clipPath id="bar"><rect x="22" y="58" width="316" height="14" rx="7"/></clipPath>
-<rect clip-path="url(#bar)" x="22.0000" y="58" width="131.4175" height="14" fill="#B383E5"/>
+<rect clip-path="url(#bar)" x="22.0000" y="58" width="131.3878" height="14" fill="#B383E5"/>
 <circle cx="27" cy="101" r="5" fill="#B383E5"/>
 <text x="38" y="106" font-size="14" text-anchor="start" font-weight="400">TypeScript</text>
-<text x="178" y="106" font-size="14" text-anchor="end" font-weight="400">41.59%</text>
-<rect clip-path="url(#bar)" x="153.4175" y="58" width="80.4470" height="14" fill="#E1C6FF"/>
+<text x="178" y="106" font-size="14" text-anchor="end" font-weight="400">41.58%</text>
+<rect clip-path="url(#bar)" x="153.3878" y="58" width="80.4288" height="14" fill="#E1C6FF"/>
 <circle cx="197" cy="101" r="5" fill="#E1C6FF"/>
 <text x="208" y="106" font-size="14" text-anchor="start" font-weight="400">JavaScript</text>
-<text x="348" y="106" font-size="14" text-anchor="end" font-weight="400">25.46%</text>
-<rect clip-path="url(#bar)" x="233.8646" y="58" width="25.6734" height="14" fill="#8975DA"/>
+<text x="348" y="106" font-size="14" text-anchor="end" font-weight="400">25.45%</text>
+<rect clip-path="url(#bar)" x="233.8166" y="58" width="25.6676" height="14" fill="#8975DA"/>
 <circle cx="27" cy="134" r="5" fill="#8975DA"/>
 <text x="38" y="139" font-size="14" text-anchor="start" font-weight="400">C#</text>
 <text x="178" y="139" font-size="14" text-anchor="end" font-weight="400">8.12%</text>
-<rect clip-path="url(#bar)" x="259.5380" y="58" width="21.5305" height="14" fill="#ECACDC"/>
+<rect clip-path="url(#bar)" x="259.4842" y="58" width="21.5257" height="14" fill="#ECACDC"/>
 <circle cx="197" cy="134" r="5" fill="#ECACDC"/>
 <text x="208" y="139" font-size="14" text-anchor="start" font-weight="400">Python</text>
 <text x="348" y="139" font-size="14" text-anchor="end" font-weight="400">6.81%</text>
-<rect clip-path="url(#bar)" x="281.0685" y="58" width="20.7932" height="14" fill="#9AB7F8"/>
+<rect clip-path="url(#bar)" x="281.0099" y="58" width="20.8600" height="14" fill="#9AB7F8"/>
 <circle cx="27" cy="167" r="5" fill="#9AB7F8"/>
 <text x="38" y="172" font-size="14" text-anchor="start" font-weight="400">Java</text>
-<text x="178" y="172" font-size="14" text-anchor="end" font-weight="400">6.58%</text>
-<rect clip-path="url(#bar)" x="301.8617" y="58" width="8.3893" height="14" fill="#BD91B4"/>
+<text x="178" y="172" font-size="14" text-anchor="end" font-weight="400">6.60%</text>
+<rect clip-path="url(#bar)" x="301.8699" y="58" width="8.3874" height="14" fill="#BD91B4"/>
 <circle cx="197" cy="167" r="5" fill="#BD91B4"/>
 <text x="208" y="172" font-size="14" text-anchor="start" font-weight="400">CSS</text>
 <text x="348" y="172" font-size="14" text-anchor="end" font-weight="400">2.65%</text>
-<rect clip-path="url(#bar)" x="310.2510" y="58" width="27.7490" height="14" fill="#584267"/>
+<rect clip-path="url(#bar)" x="310.2573" y="58" width="27.7427" height="14" fill="#584267"/>
 <circle cx="27" cy="200" r="5" fill="#584267"/>
 <text x="38" y="205" font-size="14" text-anchor="start" font-weight="400">Other</text>
 <text x="178" y="205" font-size="14" text-anchor="end" font-weight="400">8.78%</text>

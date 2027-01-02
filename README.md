@@ -105,11 +105,11 @@ Global Equb brings *equb*, the traditional Ethiopian rotating savings system, to
 
 ### Contribution trend
 
-**1,479 contributions** · **176 active days** · **644 contributions in the last 30 calendar days**
+**1,479 contributions** · **176 active days** · **633 contributions in the last 30 calendar days**
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/analytics/contribution-trend-mobile.svg">
-  <img src="assets/analytics/contribution-trend.svg" width="100%" alt="Monthly contributions from 2 Jan 2026 – 1 Jan 2027">
+  <img src="assets/analytics/contribution-trend.svg" width="100%" alt="Monthly contributions from 3 Jan 2026 – 2 Jan 2027">
 </picture>
 <!-- analytics:end -->
 
